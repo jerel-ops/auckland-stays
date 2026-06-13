@@ -1,0 +1,10 @@
+{
+  "name": "auckland-stays-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Auckland Stays portfolio site. Content is managed in a Google Sheet; scripts/build-properties.js converts it to js/properties.js at deploy time.",
+  "scripts": {
+    "build": "node scripts/build-properties.js",
+    "export-csv": "node scripts/export-to-csv.js"
+  }
+}
